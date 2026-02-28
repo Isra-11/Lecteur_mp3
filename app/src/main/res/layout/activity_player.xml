@@ -1,0 +1,64 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Bouton Back en haut à gauche -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/outline_arrow_back_24"
+        android:background="@null"
+        android:contentDescription="Back"
+        android:layout_gravity="start|top"
+        android:padding="8dp"
+        android:layout_margin="16dp"/>
+
+    <!-- Contenu centré -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/playerTitle"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/playerArtist"
+            android:textSize="18sp"
+            android:layout_marginBottom="40dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnPlay"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/baseline_play_arrow_24"
+                android:background="@null"
+                android:contentDescription="Play"/>
+
+            <ImageButton
+                android:id="@+id/btnPause"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/outline_align_justify_space_even_24"
+                android:background="@null"
+                android:layout_marginStart="24dp"
+                android:contentDescription="Stop"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>
